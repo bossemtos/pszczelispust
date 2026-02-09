@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pszczeli Strzał - Energia z natury</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/scrollreveal"></script>
+</head>
+<body>
+
+    <section class="page section-1" id="strona1">
+        <div class="container">
+            <div class="hero-content">
+                <div class="image-wrapper">
+                    <img src="butelka.png" alt="Pszczeli Strzał" class="floating-img"> 
+                    </div>
+                <div class="text-content">
+                    <h1>Pszczeli Strzał</h1>
+                    <h3>Czym jest Pszczeli Strzał?</h3>
+                    <p>To napój energetyczny nowej generacji, który łączy naturalną moc miodu z naukowo potwierdzonym działaniem witamin z grupy B. To nie jest zwykłe pobudzenie. To paliwo dla ciała i mózgu.</p>
+                    
+                    <div class="info-card">
+                        <h4>Właściwości miodu</h4>
+                        <p>Sacharoza wchłania się w jelicie cienkim z udziałem transportera SGLT1 wraz z jonami sodu, co zwiększa absorpcję wody. Fruktoza jest transportowana przez GLUT5 i metabolizowana głównie w wątrobie.</p>
+                    </div>
+
+                   <div class="socials">
+    <a href="https://www.tiktok.com/@pszczelistrzalpl.tv" target="_blank" class="social-link">
+        <img src="https://cdn-icons-png.flaticon.com/512/3046/3046121.png" alt="TikTok"> 
+        <span>@pszczelistrzalpltv</span>
+    </a>
+
+    <a href="https://www.instagram.com/pszczeli.strzal.tv/" target="_blank" class="social-link">
+        <img src="https://cdn-icons-png.flaticon.com/512/174/174855.png" alt="Instagram"> 
+        <span>@pszczeli.strzal.tv</span>
+    </a>
+</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <hr class="separator">
+
+    <section class="page section-2" id="strona2">
+    <div class="container">
+        <h2 class="reveal">Zalety napoju oraz wartości odżywcze</h2>
+        
+        <div class="grid-layout">
+            <div class="nutrition-box reveal">
+                <div class="image-slot">
+                    <div class="slot-badge">Wartości odżywcze</div>
+                    <img src="tabela.png" alt="Tabela Wartości Odżywczych" class="nutrition-img-file">
+                    <div class="img-overlay"></div>
+                </div>
+            </div>
+
+            <div class="benefits-list">
+                <ul class="styled-points">
+                    <li class="reveal"><span class="point-num">1</span> Dostarcza łatwo przyswajalne węglowodany</li>
+                    <li class="reveal"><span class="point-num">2</span> Poprawa bilansu energetycznego</li>
+                    <li class="reveal"><span class="point-num">3</span> Wspomaga regeneracje</li>
+                    <li class="reveal"><span class="point-num">4</span> Działa antyoksydacyjnie i immunomodulująco</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <script>
+        ScrollReveal().reveal('.text-content', { delay: 300, origin: 'left', distance: '50px' });
+        ScrollReveal().reveal('.image-wrapper', { delay: 500, origin: 'right', distance: '50px' });
+        ScrollReveal().reveal('.nutrition-box', { delay: 300, scale: 0.8 });
+        ScrollReveal().reveal('.benefits-list li', { interval: 200, origin: 'bottom', distance: '20px' });
+    </script>
+</body>
+</html>
+
+// made by a.n
